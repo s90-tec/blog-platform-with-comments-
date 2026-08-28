@@ -1,0 +1,31 @@
+{
+  "name": "blog-platform-with-comments",
+  "version": "1.0.0",
+  "description": "Full-stack modern blog platform with comments, authentication, and rich interactions",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "seed": "node server/db/seed.js",
+    "test": "node test/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0"
+  },
+  "keywords": [
+    "blog",
+    "fullstack",
+    "express",
+    "sqlite",
+    "javascript",
+    "comments"
+  ],
+  "author": "",
+  "license": "MIT"
+}
